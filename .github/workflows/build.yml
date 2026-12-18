@@ -42,11 +42,25 @@ jobs:
           chmod +x gradlew
           ./gradlew make makePluginsJson
 
+      - name: Generate repository manifest
+        run: |
+          cat > repo.json <<EOF
+          {
+            "name": "4KHDHub CloudStream Plugins",
+            "description": "4KHDHub movies and web series provider repository",
+            "manifestVersion": 1,
+            "pluginLists": [
+              "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/builds/plugins.json"
+            ]
+          }
+          EOF
+
       - name: Publish builds branch
         run: |
           mkdir -p "$RUNNER_TEMP/builds"
           cp FourKHdHub/build/*.cs3 "$RUNNER_TEMP/builds/"
           cp build/plugins.json "$RUNNER_TEMP/builds/"
+          cp repo.json "$RUNNER_TEMP/builds/"
           cd "$RUNNER_TEMP/builds"
           git init -b builds
           git config user.email "actions@github.com"
