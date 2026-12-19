@@ -1,0 +1,8 @@
+{
+    "name":  "CloudStream Plugins",
+    "description":  "Personal CloudStream provider repository",
+    "manifestVersion":  1,
+    "pluginLists":  [
+                        "https://raw.githubusercontent.com/emenjaypro/cloudstream-repo/main/plugins.json"
+                    ]
+}

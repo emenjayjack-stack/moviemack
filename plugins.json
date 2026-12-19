@@ -1,0 +1,23 @@
+[
+    {
+        "url": "https://raw.githubusercontent.com/emenjaypro/cloudstream-repo/main/FourKHdHub.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "FourKHdHub",
+        "internalName": "FourKHdHub",
+        "authors": [
+            "ollie"
+        ],
+        "description": "4KHDHub (4khdhub.lol) movies and web series with HubCloud/HubDrive download links.",
+        "fileSize": 33145,
+        "repositoryUrl": "https://github.com/emenjaypro/cloudstream-repo",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://4khdhub.lol/images/4KHDHUB-Bright-Logo.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-00d142b2a3f76cd8597b1ac564a5f5f5f3148b8efe5ed63a5e0b05e68cc37b34"
+    }
+]
