@@ -13,7 +13,7 @@ Personal CloudStream provider repository. Built locally and published to `main` 
 Requirements: JDK 17 and Android SDK with platform 36 + build-tools 36.
 
 ```powershell
-.\publish-local.ps1 -Owner emenjaypro -Repo moviemack
+.\publish-local.ps1 -Owner mackpro -Repo moviemack
 ```
 
 The script builds the plugin, copies the `.cs3` and `plugins.json` to the repo root, and writes `repo.json`.
@@ -24,7 +24,7 @@ The script builds the plugin, copies the `.cs3` and `plugins.json` to the repo r
 2. Paste:
 
 ```text
-https://raw.githubusercontent.com/emenjaypro/moviemack/main/repo.json
+https://raw.githubusercontent.com/mackpro/moviemack/main/repo.json
 ```
 
 3. Save, open the repository, install **FourKHdHub**
