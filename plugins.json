@@ -1,6 +1,6 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/mackpro/moviemack/main/FourKHdHub.cs3",
+        "url": "https://raw.githubusercontent.com/emenjayjack-stack/moviemack/main/FourKHdHub.cs3",
         "status": 1,
         "version": 1,
         "name": "FourKHdHub",
@@ -10,7 +10,7 @@
         ],
         "description": "4KHDHub (4khdhub.lol) movies and web series with HubCloud/HubDrive download links.",
         "fileSize": 33145,
-        "repositoryUrl": "https://github.com/mackpro/moviemack",
+        "repositoryUrl": "https://github.com/emenjayjack-stack/moviemack",
         "language": "en",
         "tvTypes": [
             "Movie",

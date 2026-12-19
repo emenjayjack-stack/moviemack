@@ -3,6 +3,6 @@
     "description":  "Personal CloudStream provider repository",
     "manifestVersion":  1,
     "pluginLists":  [
-                        "https://raw.githubusercontent.com/mackpro/moviemack/main/plugins.json"
+                        "https://raw.githubusercontent.com/emenjayjack-stack/moviemack/main/plugins.json"
                     ]
 }
