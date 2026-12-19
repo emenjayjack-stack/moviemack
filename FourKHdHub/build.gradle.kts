@@ -15,4 +15,7 @@ cloudstream {
     requiresResources = false
     language = "en"
     iconUrl = "https://4khdhub.lol/images/4KHDHUB-Bright-Logo.png"
+
+    // Artifacts live on the main branch so the new repo needs no Actions/builds branch.
+    buildBranch = "main"
 }

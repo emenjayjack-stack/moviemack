@@ -3,6 +3,8 @@ build/
 **/build/
 local.properties
 .idea/
+.kotlin/
 *.iml
 *.apk
 *.dex
+.git-old*/
